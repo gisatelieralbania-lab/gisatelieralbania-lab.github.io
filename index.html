@@ -69,4 +69,4 @@ c.forEach((d,i)=>{const x=document.createElement('button');x.type='button';x.cla
 x.onclick=()=>{c.forEach((e,j)=>{e.classList.toggle('on',i==j);bar.children[j].setAttribute('aria-pressed',i==j)})};bar.append(x)});
 bar.firstChild.click();
 if(!matchMedia('(prefers-reduced-motion:reduce)').matches){const o=new IntersectionObserver(es=>es.forEach(e=>{if(!e.isIntersecting)return;o.unobserve(e.target);const n=+e.target.dataset.n;let k=0;const step=()=>{e.target.textContent=Math.round(n*++k/40);if(k<40)requestAnimationFrame(step)};step()}));document.querySelectorAll('[data-n]').forEach(e=>o.observe(e))}
-</script></body></html>
+</script><!-- Cloudflare Web Analytics --><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "ae704d4775114ab8a115effebe88bcb3"}'></script><!-- End Cloudflare Web Analytics --></body></html>
